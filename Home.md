@@ -13,4 +13,4 @@ Chromeでしか動作しません。
 - pineapple
 - pen  
 [グーグル](http://www.google.co.jp)  
-![https://secure.nicovideo.jp/payment/material/img/register/landing/theme/logo_niconico.png]()
+![](https://secure.nicovideo.jp/payment/material/img/register/landing/theme/logo_niconico.png)

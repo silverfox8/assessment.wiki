@@ -12,4 +12,4 @@ Chromeでしか動作しません。
 - pen
 - pineapple
 - pen
-
+[グーグル](http://www.google.co.jp)

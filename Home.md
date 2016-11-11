@@ -11,5 +11,5 @@ Chromeでしか動作しません。
 - apple
 - pen
 - pineapple
-- pen
+- pen  
 [グーグル](http://www.google.co.jp)

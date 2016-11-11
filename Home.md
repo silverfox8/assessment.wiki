@@ -8,3 +8,8 @@ Chromeでしか動作しません。
 *hogehoge*  
 **hogehoge**  
 ***hogehoge***  
+-apple
+-pen
+-pineapple
+-pen
+
